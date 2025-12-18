@@ -1,4 +1,4 @@
-# Learning Git
+# Mastering Git
 
 Here's our to do:
 [x] Create new file
